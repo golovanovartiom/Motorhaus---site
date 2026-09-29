@@ -1,0 +1,81 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#101110" />
+  <title>Motorhaus — автомобильный каталог</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Motorhaus — главная"><span class="brand-mark">M</span><span>MOTORHAUS<span class="brand-dot">.</span></span></a>
+      <nav class="main-nav" aria-label="Главная навигация">
+        <a class="nav-link active" href="#home">Каталог</a>
+        <a class="nav-link" href="#brands">Марки</a>
+        <a class="nav-link placeholder-link" href="#">Подбор авто <span class="soon">скоро</span></a>
+        <a class="nav-link placeholder-link" href="#">О нас <span class="soon">скоро</span></a>
+      </nav>
+      <a class="header-cta" href="#catalog">Смотреть авто <span>↗</span></a>
+      <button class="menu-toggle" aria-label="Открыть меню">☰</button>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-photo" aria-hidden="true"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <div class="eyebrow"><span class="pulse"></span> ВЫБРАННЫЕ АВТОМОБИЛИ</div>
+          <h1>Характер.<br><em>В каждом</em> движении.</h1>
+          <p>Каталог автомобилей, которые созданы<br class="desktop-only"> оставлять впечатление.</p>
+          <a href="#catalog" class="hero-button">Исследовать каталог <span>↘</span></a>
+        </div>
+        <div class="hero-foot"><span>01 / 04 — ИЗБРАННОЕ</span><span>ЭСТЕТИКА В ДЕТАЛЯХ</span></div>
+        <div class="hero-index">01<span> — </span>04</div>
+      </section>
+
+      <section class="intro-row" id="brands">
+        <div><span class="section-kicker">01 / КОЛЛЕКЦИЯ</span><h2>Найди свой<br><span>характер.</span></h2></div>
+        <p>Четыре легендарные марки.<br>Один каталог, чтобы выбрать своё.</p>
+        <div class="brand-chips" role="group" aria-label="Фильтр по маркам">
+          <button class="chip selected" data-brand="all">Все марки</button>
+          <button class="chip" data-brand="BMW">BMW</button>
+          <button class="chip" data-brand="Mercedes-Benz">Mercedes</button>
+          <button class="chip" data-brand="Audi">Audi</button>
+          <button class="chip" data-brand="Porsche">Porsche</button>
+        </div>
+      </section>
+
+      <section class="catalog" id="catalog">
+        <div class="catalog-heading"><div><span class="section-kicker">АВТОМОБИЛИ В НАЛИЧИИ</span><h2>Выбор редакции</h2></div><span class="results-count"><b id="count">04</b> автомобиля</span></div>
+        <div class="car-grid" id="carGrid">
+          <article class="car-card" data-brand="BMW">
+            <div class="car-image image-bmw"><span class="car-tag">СПОРТ-СЕДАН</span><button class="save-button" aria-label="Сохранить автомобиль">♡</button><span class="image-number">01</span></div>
+            <div class="car-info"><div class="car-title"><div><span class="car-brand">BMW</span><h3>M4 Competition</h3></div><span class="year">2024</span></div><div class="specs"><span>3.0 л · 510 л.с.</span><span>Автомат · Бензин</span></div><div class="car-bottom"><strong>€ 112 900</strong><a href="#" class="details placeholder-link">Подробнее <span>↗</span></a></div></div>
+          </article>
+          <article class="car-card" data-brand="Mercedes-Benz">
+            <div class="car-image image-mercedes"><span class="car-tag">ПРЕМИУМ-СЕДАН</span><button class="save-button" aria-label="Сохранить автомобиль">♡</button><span class="image-number">02</span></div>
+            <div class="car-info"><div class="car-title"><div><span class="car-brand">MERCEDES-BENZ</span><h3>AMG GT 4-Door</h3></div><span class="year">2024</span></div><div class="specs"><span>4.0 л · 585 л.с.</span><span>Автомат · Бензин</span></div><div class="car-bottom"><strong>€ 168 500</strong><a href="#" class="details placeholder-link">Подробнее <span>↗</span></a></div></div>
+          </article>
+          <article class="car-card" data-brand="Audi">
+            <div class="car-image image-audi"><span class="car-tag">СПОРТ-КУПЕ</span><button class="save-button" aria-label="Сохранить автомобиль">♡</button><span class="image-number">03</span></div>
+            <div class="car-info"><div class="car-title"><div><span class="car-brand">AUDI</span><h3>RS 7 Sportback</h3></div><span class="year">2023</span></div><div class="specs"><span>4.0 л · 600 л.с.</span><span>Автомат · Бензин</span></div><div class="car-bottom"><strong>€ 124 000</strong><a href="#" class="details placeholder-link">Подробнее <span>↗</span></a></div></div>
+          </article>
+          <article class="car-card" data-brand="Porsche">
+            <div class="car-image image-porsche"><span class="car-tag">СПОРТ-КАР</span><button class="save-button" aria-label="Сохранить автомобиль">♡</button><span class="image-number">04</span></div>
+            <div class="car-info"><div class="car-title"><div><span class="car-brand">PORSCHE</span><h3>911 Carrera GTS</h3></div><span class="year">2024</span></div><div class="specs"><span>3.0 л · 541 л.с.</span><span>PDK · Бензин</span></div><div class="car-bottom"><strong>€ 179 900</strong><a href="#" class="details placeholder-link">Подробнее <span>↗</span></a></div></div>
+          </article>
+        </div>
+      </section>
+      <section class="closing"><span class="section-kicker">MOTORHAUS — ДВИЖЕНИЕ С ХАРАКТЕРОМ</span><a href="#home">Наверх ↑</a></section>
+    </main>
+    <footer><a class="brand" href="#home"><span class="brand-mark">M</span><span>MOTORHAUS<span class="brand-dot">.</span></span></a><span>© 2025 MOTORHAUS. ВСЕ ПРАВА ЗАЩИЩЕНЫ.</span><span>СОЗДАНО ДЛЯ ТЕХ, КТО ВЫБИРАЕТ СТИЛЬ.</span></footer>
+  </div>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
